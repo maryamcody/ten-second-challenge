@@ -1,0 +1,3 @@
+silero_vad.onnx: Silero VAD (v5, ONNX), MIT License, Copyright (c) 2020-present Silero Team. See LICENSE.
+Source of this file: https://huggingface.co/onnx-community/silero-vad (onnx/model.onnx, unchanged). Official project: https://github.com/snakers4/silero-vad (LICENSE checked Nov 5, 2026: MIT).
+Input: 512 samples of 16 kHz audio plus the previous 64 samples (576 total), state [2,1,128], sr=16000. Output: speech probability 0..1.
